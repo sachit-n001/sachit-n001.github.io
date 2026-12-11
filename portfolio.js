@@ -80,7 +80,7 @@ function resume(){
  '<h2>Education</h2><p><strong>Rutgers University, New Brunswick</strong><br>M.S. Machine Learning · Expected December 2027<br>B.S. Computer Engineering · May 2026</p>'+
  '<h2>Experience</h2>'+[...document.querySelectorAll('#experience article')].map(a=>'<strong>'+a.querySelector('h3').textContent+'</strong> · '+a.querySelector('small').textContent+'<p>'+a.querySelector('p').firstChild.textContent+'</p>').join('')+
  '<h2>Selected Projects</h2>'+[0,1,2].map(i=>'<p><a class="link" href="#'+slugs[i]+'">'+projects[i][1]+'</a> · '+projects[i][2]+'<br>'+projects[i][3]+'</p>').join('')+
- '<h2>RU SAPA Leadership</h2><p>As president and captain, I led over 50 people, managed more than $30,000 in team funds and helped increase annual funding by about $10,000. We placed third at Legends 2026.</p>' +
+ '<h2>RU SAPA Leadership</h2><p>As president and captain of Rutgers South Asian Performing Arts (RU SAPA), I led over 50 people, managed more than $30,000 in team funds and helped increase annual funding by about $10,000. We placed third at Legends 2026.</p>' +
  '<h2>Film Production</h2><p>I worked as a production assistant on multiple Netflix projects and coordinated and performed in RU SAPA’s dance sequence in <i>Best of the Best</i>.</p></article>';
 }
 
