@@ -76,7 +76,7 @@ function chart(){
  [3752.97,2166.77,1175.35].map((seconds,i)=>'<div class="bar"><span>'+['1 GPU','4 GPUs','8 GPUs'][i]+'</span><i style="width:'+seconds/3752.97*100+'%"></i><span>'+(seconds/60).toFixed(1)+' min</span></div>').join('')+'</div>';
 }
 function resume(){
- return '<a href="#" class="link">Home</a><article class="resume"><button class="pill" onclick="window.print()">Print / Save PDF</button><h1>Sachit Nigam</h1><p>Machine Learning & Software Engineering · New Jersey<br><a href="mailto:sachitnigam11@gmail.com">sachitnigam11@gmail.com</a> · <a class="link" href="https://github.com/sachit-n001">GitHub</a> · <a class="link" href="https://www.linkedin.com/in/sachitn/">LinkedIn</a></p>'+
+ return '<a href="#" class="link">Home</a><article class="resume"><a class="pill resume-pdf" href="Sachit-Nigam-Resume.pdf" target="_blank" rel="noopener">View Résumé (PDF)</a><h1>Sachit Nigam</h1><p>Machine Learning & Software Engineering · New Jersey<br><a href="mailto:sachitnigam11@gmail.com">sachitnigam11@gmail.com</a> · <a class="link" href="https://github.com/sachit-n001">GitHub</a> · <a class="link" href="https://www.linkedin.com/in/sachitn/">LinkedIn</a></p>'+
  '<h2>Education</h2><p><strong>Rutgers University, New Brunswick</strong><br>M.S. Machine Learning · Expected December 2027<br>B.S. Computer Engineering · May 2026</p>'+
  '<h2>Experience</h2>'+[...document.querySelectorAll('#experience article')].map(a=>'<strong>'+a.querySelector('h3').textContent+'</strong> · '+a.querySelector('small').textContent+'<p>'+a.querySelector('p').firstChild.textContent+'</p>').join('')+
  '<h2>Selected Projects</h2>'+[0,1,2].map(i=>'<p><a class="link" href="#'+slugs[i]+'">'+projects[i][1]+'</a> · '+projects[i][2]+'<br>'+projects[i][3]+'</p>').join('')+
